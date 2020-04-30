@@ -6,8 +6,7 @@ App Link - [Download App](https://github.com/abdheshnayak/OffChat/blob/master/ap
 
 #### ScreenShots
 
-![Image of the Main Screen](screenshots/1.png)
-
+![Image of the Main Screen](https://github.com/abdheshnayak/OffChat/raw/master/screenshots/1.png) 
 
 ## Built With
 
